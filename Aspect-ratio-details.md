@@ -1,0 +1,1 @@
+![Aspect ratio details](https://imgur.com/a/8lEHK)
