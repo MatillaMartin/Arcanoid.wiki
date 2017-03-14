@@ -1,1 +1,1 @@
-![Aspect ratio details](http://imgur.com/P1b1MSm)
+![Aspect ratio details](http://i.imgur.com/P1b1MSm.png)
